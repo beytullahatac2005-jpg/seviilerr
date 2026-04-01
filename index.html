@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beytullah ❤️ Sümeyye</title>
+
+<style>
+body {
+    margin:0;
+    font-family: Arial;
+    text-align:center;
+    background: linear-gradient(to bottom, #ffe6e6, #ffffff);
+}
+
+/* Şifre ekranı */
+#login {
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:#ff3366;
+    color:white;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+}
+
+input {
+    padding:10px;
+    font-size:18px;
+    border-radius:10px;
+    border:none;
+    margin-top:10px;
+}
+
+button {
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    background:white;
+    color:#ff3366;
+    border-radius:10px;
+    font-size:16px;
+}
+
+#site {
+    display:none;
+}
+
+h1 {
+    color:#ff3366;
+    margin-top:30px;
+}
+
+img {
+    width:90%;
+    max-width:300px;
+    border-radius:15px;
+    margin:10px;
+}
+
+.section {
+    margin-top:30px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Şifre -->
+<div id="login">
+    <h2>Şifreyi gir 💖</h2>
+    <input type="password" id="sifre" placeholder="GGAAyyyy">
+    <button onclick="kontrol()">Giriş</button>
+</div>
+
+<!-- Site -->
+<div id="site">
+
+<h1>Beytullah ❤️ Sümeyye</h1>
+<p id="sayac"></p>
+
+<div class="section">
+<h2>02.08.2025 💕</h2>
+<p>
+Sen hayatıma girdiğin gün…  
+Her şey değişti.  
+Kalbim artık sadece seninle atıyor ❤️
+</p>
+
+<img src="foto1.jpg">
+<img src="foto2.jpg">
+</div>
+
+<div class="section">
+<h2>06.09.2025 🪖</h2>
+<p>
+Mesafeler vardı ama sevgimiz daha güçlüydü…  
+Her gece seni düşünerek uyudum.  
+Kalbim hep seninleydi ❤️
+</p>
+</div>
+
+<div class="section">
+<h2>24.02.2026 ❤️</h2>
+<p>
+Sana tekrar sarıldığım an…  
+Hayatımın en güzel anıydı.  
+İyi ki varsın Sümeyye 💖
+</p>
+
+<img src="foto3.jpg">
+</div>
+
+<h2>Seni Çok Seviyorum ❤️</h2>
+
+</div>
+
+<script>
+// Şifre kontrol
+function kontrol() {
+    let sifre = document.getElementById("sifre").value;
+    if(sifre === "02082025") {
+        document.getElementById("login").style.display="none";
+        document.getElementById("site").style.display="block";
+    } else {
+        alert("Yanlış şifre 😢");
+    }
+}
+
+// Sayaç
+let baslangic = new Date("2025-08-02");
+let sayac = document.getElementById("sayac");
+
+setInterval(() => {
+    let simdi = new Date();
+    let fark = simdi - baslangic;
+
+    let gun = Math.floor(fark / (1000*60*60*24));
+    let saat = Math.floor((fark / (1000*60*60)) % 24);
+
+    sayac.innerHTML = "Tanışalı " + gun + " gün " + saat + " saat oldu ❤️";
+},1000);
+</script>
+
+</body>
+</html>
